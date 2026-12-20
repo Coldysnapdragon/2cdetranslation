@@ -36364,6 +36364,69 @@ Zukünftiger Endlos-Herausforderer
 [BOSS_CHALLENGE_HEAD_DES_ID_25150]
 Für Spieler, die Ergebnisse in der Dunklen Endlos-Herausforderung erzielt haben.
 
+[NOQIN_LEVEL_NAME_01]
+Ruinen des unterirdischen Palastes – Tag 1
+
+[NOQIN_LEVEL_NAME_02]
+Ruinen des unterirdischen Palastes – Tag 2
+
+[NOQIN_LEVEL_NAME_03]
+Ruinen des unterirdischen Palastes – Tag 3
+
+[NOQIN_LEVEL_NAME_04]
+Ruinen des unterirdischen Palastes – Tag 4
+
+[NOQIN_LEVEL_NAME_05]
+Ruinen des unterirdischen Palastes – Tag 5
+
+[NOQIN_LEVEL_NAME_06]
+Ruinen des unterirdischen Palastes – Tag 6
+
+[NOQIN_LEVEL_NAME_07]
+Ruinen des unterirdischen Palastes – Tag 7
+
+[NOQIN_LEVEL_NAME_08]
+Ruinen des unterirdischen Palastes – Tag 8
+
+[NOQIN_LEVEL_NAME_09]
+Ruinen des unterirdischen Palastes – Tag 9
+
+[NOQIN_LEVEL_NAME_10]
+Ruinen des unterirdischen Palastes – Tag 10
+
+[NOQIN_LEVEL_NAME_01_H]
+Ruinen des unterirdischen Palastes (schwer) – Tag 1
+
+[NOQIN_LEVEL_NAME_02_H]
+Ruinen des unterirdischen Palastes (Schwer) – Tag 2
+
+[NOQIN_LEVEL_NAME_03_H]
+Ruinen des unterirdischen Palastes (Schwer) – Tag 3
+
+[NOQIN_LEVEL_NAME_04_H]
+Ruinen des unterirdischen Palastes (Schwer) – Tag 4
+
+[NOQIN_LEVEL_NAME_05_H]
+Ruinen des unterirdischen Palastes (Schwer) – Tag 5
+
+[NOQIN_LEVEL_NAME_06_H]
+Ruinen des unterirdischen Palasts (schwer) – 6. Tag
+
+[NOQIN_LEVEL_NAME_07_H]
+Ruinen des unterirdischen Palasts (schwer) – 7. Tag
+
+[NOQIN_LEVEL_NAME_08_H]
+Ruinen des unterirdischen Palasts (schwer) – 8. Tag
+
+[NOQIN_LEVEL_NAME_09_H]
+Ruinen des unterirdischen Palasts (schwer) – Tag 9
+
+[NOQIN_LEVEL_NAME_10_H]
+Ruinen des unterirdischen Palasts (schwer) – Tag 10
+
+[NOQIN_LEVEL_NAME_DANGERROOM]
+Qin Shi Palast – Level {LEVEL_NUMBER}
+
 [BOSS_CHALLENGE_HEAD_ID_25150]
 Dunkler Endlos-Herausforderer
 
@@ -85036,6 +85099,18 @@ Beim Verbannen eines Zombies besteht eine 30-prozentige Chance, ihn dauerhaft zu
 [AEONIUM_SUPERSKILL]
 Herr der Leere
 
+[ADVICE_SEED_REFRESH_MAUSOLEUM]
+Die Pflanze ist gestorben
+
+[END_BUTTON]
+Diese Herausforderungsrunde abschliessen
+
+[EXIT_DANGER_ROOM_HEADER_MAUSOLEUM]
+Abschliessen
+
+[EXIT_DANGER_ROOM_BODY_MAUSOLEUM]
+Möchtest du diese Endlos-Herausforderung abschliessen?
+
 [AEONIUM_SUPERSKILL_DES]
 Beim Verbannen eines Zombies besteht eine x-prozentige Chance, ihn dauerhaft zu verbannen und sofort einen explosiven Angriff auszulösen. Zombies, die nicht sofort getötet werden können, werden dennoch verbannt und verursachen Schaden in Höhe des Zehnfachen ihrer Angriffskraft. Eliten und Bosse können nicht verbannt werden.
 
@@ -85084,4 +85159,4 @@ Gegenstandsbetrug erkannt.
 [ZOMBOSS_QIGONG_CURE_WARNING]
 Die nächste Goldene Glocke hat noch {NUM} Sekunden zum Aufladen.
 
-[PVZ2_CHINESE_END]SE_END]SE_END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]_END]ESE_END]_END]D]ESE_END]_END]_END]ESE_END]_END]_END]_END]ESE_END]_END]ND]ESE_END]_END]END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]_END]ESE_END]_END]_END]_END]D]ND]D]D]ND]D]D]
+[PVZ2_CHINESE_END]SE_END]SE_END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]_END]ESE_END]_END]D]ESE_END]_END]_END]ESE_END]_END]_END]_END]ESE_END]_END]ND]ESE_END]_END]END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]_END]ESE_END]_END]_END]_END]D]ND]D]D]ND]D]D]D]
