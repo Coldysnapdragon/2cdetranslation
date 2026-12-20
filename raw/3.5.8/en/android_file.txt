@@ -85111,6 +85111,39 @@ Beenden
 [NEW_PLANT_UI_TEAM_EDIT_SCREEN_TEAM_TITLE]
 Teams
 
+[NEW_AVATAR_EFFECT]
+Kostümseffekt
+
+[PLANT_AVATAR_EFFECT_BUTTON_ON]
+Aus
+
+[PLANT_AVATAR_EFFECT_BUTTON_OFF]
+An
+
+[PLANT_AVATAR_EFFECT_BUTTON_DISABLED]
+Kostüm-Effekt
+
+[PLANT_AVATAR_EFFECT_DIALOG_TITLE]
+Kostüm-Effekt aktivieren
+
+[PLANT_AVATAR_EFFECT_OPEN]
+Ein
+
+[PLANT_AVATAR_EFFECT_CLOSE]
+Aus
+
+[PLANT_AVATAR_EFFECT_CANCEL]
+Abbrechen
+
+[PLANT_AVATAR_EFFECT_CONFIRM]
+Bestätigen
+
+[PLANT_AVATAR_EFFECT_INFO]
+Wenn deaktiviert, wird das Aussehen des Kostüm's behalten, aber die Statusveränderungen werden deaktiviert.
+
+[PLANT_AVATAR_EFFECT_DISABLED_NOTICE]
+Kostüm-Effekt deaktiviert
+
 [EXIT_DANGER_ROOM_HEADER_MAUSOLEUM]
 Abschliessen
 
