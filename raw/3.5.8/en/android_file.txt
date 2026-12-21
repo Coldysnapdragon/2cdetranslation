@@ -76732,6 +76732,18 @@ Nach jeweils 9 abgeschlossenen Leveln ist das 10. Level ein Boss-Level. Der Boss
 [MAUSOLEUMDANGERROOM_HOWTOPLAY_9_DESCRIPTION]
 Nach einem gescheiterten Versuch oder beim Verlassen des Spiels nach Abschluss des Levels erhält der Spieler eine bestimmte Menge an Kupfermünzen und Seelensteinen als Belohnung
 
+[UNCHARTED_PHATBEET]
+Außerweltliche Fette Beete
+
+[UNCHARTED_PHATBEET_TOOLTIP]
+Fügt um sich geringen Schaden zu
+
+[UNCHARTED_CARROTLAUNCHER]
+Außerweltliche Karrotilerie 
+
+[UNCHARTED_CARROTLAUNCHER_TOOLTIP]
+Feuert Karottenraketen ab und fügt den Zombies vor sich massiven Schaden zu.
+
 [MAT_MAUSOLEUM_NORMAL_COIN]
 Kupfermünze
 
