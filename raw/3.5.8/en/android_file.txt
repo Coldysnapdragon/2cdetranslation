@@ -5806,7 +5806,7 @@ Durch manuelles Antippen können alle Zombies auf dem Bildschirm eingefroren wer
 {FLAVOR}Eispilz wirkt mürrisch, aber nicht, weil er unglücklich oder abweisend ist, sondern wegen einer alten Verletzung aus seiner Kindheit, die seine Gesichtsnerven lähmt.
 
 [GLACIERSHROOM_TOOLTIP]
-Attackiert Zombies vor sich mit Eiszapfen und kann angetippt werden um den ganzen Rasen einzufrieren.
+Attackiert Zombies um sich mit Eiszapfen und kann angetippt werden um den ganzen Rasen einzufrieren.
 
 [GLACIERSHROOM_SKILL_LEVEL1]
 Der strenge Winter bricht herein
@@ -76721,7 +76721,7 @@ Nach Abschluss eines Levels werden die Aufstellung, die Sonnenenergie und die au
 Der Spieler kann den Endlosmodus vorübergehend verlassen. Beim erneuten Betreten wird der gespeicherte Fortschritt geladen und das Spiel an dieser Stelle fortgesetzt.
 
 [MAUSOLEUMDANGERROOM_HOWTOPLAY_6_DESCRIPTION]
-Nach einem gescheiterten Versuch oder beim Verlassen des Spiels nach der Auswertung erhält der Spieler eine bestimmte Menge an Kupfermünzen und Jadesteinen als Belohnung.
+Nach einem gescheiterten Versuch oder beim Verlassen des Spiels nach der Auswertung erhält der Spieler eine bestimmte Menge an Kupfermünzen und Jadesteinen als Belohnung. Diese steigen exponential.
 
 [MAUSOLEUMDANGERROOM_HOWTOPLAY_7_DESCRIPTION]
 In diesem geheimen Bereich können zwei Pflanzen der zweiten Generation verwendet werden. Bei jedem Speichervorgang im Endlosmodus können nur die zuvor ausgewählten zwei Pflanzen der zweiten Generation verwendet werden.
