@@ -44662,6 +44662,42 @@ Die Anzahl der Drachenatems-Angriffe wird auf 5 erhöht.
 [DMDRAGONFRUIT_TOOLTIP]
 Greift mit Materie-Feuerbällen an, verursacht Schaden vom Typ „Kosmos“ und versetzt die Ziele in den Quantenzustand.
 
+[PRODUCT_CARNIVAL_6]
+Gutschein für ein kleines Paket kaufen
+
+[PRODUCT_CARNIVAL_6_SHORTDESC]
+Gutschein für ein kleines Paket
+
+[PRODUCT_CARNIVAL_30]
+Gutschein für ein mittleres Paket kaufen
+
+[PRODUCT_CARNIVAL_30_SHORTDESC]
+Gutschein für ein mittleres Paket
+
+[PRODUCT_CARNIVAL_68]
+Gutschein für eine große Tasche kaufen
+
+[PRODUCT_CARNIVAL_68_SHORTDESC]
+Gutschein für eine große Tasche
+
+[PRODUCT_CARNIVAL_128]
+Gutschein für einen kleinen Beutel kaufen
+
+[PRODUCT_CARNIVAL_128_SHORTDESC]
+Gutschein für einen kleinen Beutel
+
+[PRODUCT_CARNIVAL_328]
+Gutschein für eine mittlere Tasche kaufen
+
+[PRODUCT_CARNIVAL_328_SHORTDESC]
+Gutschein für eine mittlere Tasche
+
+[PRODUCT_CARNIVAL_648]
+Gutschein für eine große Tasche kaufen
+
+[PRODUCT_CARNIVAL_648_SHORTDESC]
+Gutschein für eine große Tasche
+
 [NAGASALAK]
 Salak
 
@@ -54740,7 +54776,7 @@ Gutschein für kleinen Taschentausch kaufen
 [PRODUCT_CARNIVAL_128_SHORTDESC]
 Gutschein für kleinen Taschentausch Gutschein
 
-[PRODUCT_CARNIVAL_128_SHORTDESC] CT_CARNIVAL_328]
+[PRODUCT_CARNIVAL_128_SHORTDESC]
 Gutschein für mittelgroßen Umtausch kaufen
 
 [PRODUCT_CARNIVAL_328_SHORTDESC]
@@ -85365,4 +85401,4 @@ Gegenstandsbetrug erkannt.
 [ZOMBOSS_QIGONG_CURE_WARNING]
 Die nächste Goldene Glocke hat noch {NUM} Sekunden zum Aufladen.
 
-[PVZ2_CHINESE_END]SE_END]SE_END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]_END]ESE_END]_END]D]ESE_END]_END]_END]ESE_END]_END]_END]_END]ESE_END]_END]ND]ESE_END]_END]END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]_END]ESE_END]_END]_END]_END]D]ND]D]D]ND]D]D]ND]_END]_END]_END]D]ND]D]D]ND]D]D]
+[PVZ2_CHINESE_END]SE_END]SE_END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]_END]ESE_END]_END]D]ESE_END]_END]_END]ESE_END]_END]_END]_END]ESE_END]_END]ND]ESE_END]_END]END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]_END]ESE_END]_END]_END]_END]D]ND]D]D]ND]D]D]]D]ND]D]D]ND]D]D]
