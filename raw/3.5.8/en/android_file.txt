@@ -44616,6 +44616,152 @@ Angriffskraft um 10% erhöht
 [NEW_AVATAR_SHORT_DESCRIPTION_CHAINSAWBURMANNII_1]
 Cappy
 
+[NEW_AVATAR_SHORT_DESCRIPTION_DMDRAGONFRUIT_1]
+Drachenfrucht-Drachenflügel
+
+[NEW_AVATAR_DESCRIPTION_DMDRAGONFRUIT_1]
+Angriffskraft um 15% erhöht
+
+[DMDRAGONFRUIT]
+Schwarze-Materie-Drachenfrucht
+
+[DMDRAGONFRUIT_DESCRIPTION]
+{KEYWORD}Reichweite: {STAT} eine Reihe
+{KEYWORD}Pflanzenmerkmale: {STAT} rote Pflanze, Kosmos-Familie
+
+{FLAVOR}Ihre Vorfahren wurden bis in die Tiefen des Weltalls gejagt. Deren Nachfahren fordern jetzt kalte, fruchtige Rache.
+
+[DMDRAGONFRUIT_DESCRIPTION_HEADER]
+Spuckt Dunkle-Materie-Feuerbälle aus, die getroffenen Zombies Schaden vom Typ „Kosmos“ zufügen und den Zustand „Quantum“ verursachen. Im Zustand „Quantum“ verlangsamt sich die Zaubergeschwindigkeit von Zauberer-Zombies um das Dreifache; normale Kugeln, die einen Zombie im Zustand „Quantum“ treffen, werden nicht zerstört, sondern verursachen Schaden und lösen den Treffer-Effekt der Kugel aus
+
+[STORE_PRODUCT_AVATAR_DMDRAGONFRUIT_TITLE]
+Schwarze-Materie-Drachenfrucht-Outfit
+
+[DMDRAGONFRUIT_NEW_SKILL_LEVEL1_DES]
+Spuckt dunkle-Materie-Feuerbälle aus, die getroffenen Zombies Schaden vom Typ „Kosmos“ zufügen und ihnen den Zustand „Quantum“ auferlegen.
+Quantenzustand: Die Zaubergeschwindigkeit von Zauberer-Zombies verlangsamt sich um das Dreifache; normale Projektile, die einen Zombie im Quantenzustand treffen, dringen durch, ohne zu verschwinden, verursachen normalen Schaden und lösen den Treffer-Effekt des Projektils aus.
+
+[DMDRAGONFRUIT_NEW_SKILL_LEVEL2_DES]
+Wenn die Feuerkugel das Ziel trifft, löst sie hinter dem Ziel eine Explosion mit einem Radius von einem Feld aus, die den Zombies im Wirkungsbereich Kosmusschaden zufügt und ihnen den Quantenzustand auferlegt.
+
+[DMDRAGONFRUIT_NEW_SKILL_LEVEL3_DES]
+Der Explosionsradius der Feuerkugel wird auf einen fächerförmigen Bereich erweitert, der den Zombies im Wirkungsbereich Kosmusschaden zufügt und ihnen den Quantenzustand auferlegt.
+
+[DMDRAGONFRUIT_NEW_SKILL_LEVEL4_DES]
+Beim Pflanzen besteht eine geringe Wahrscheinlichkeit, dass direkt die Spezialdünger-Fähigkeit ausgelöst wird.
+
+[DMDRAGONFRUIT_NEW_SKILL_LEVEL5_DES]
+Bei Angriffen besteht eine Wahrscheinlichkeit von 30%, dass eine Kollapskugel abgeschossen wird. Trifft die Kollapskugel den ersten Zombie, vernichtet sie alle Nicht-Elite- und Nicht-Boss-Zombies in diesem Feld und verwandelt sich anschließend in eine normale Angriffskugel, die ihren Flug fortsetzt. Nach dem Einsatz der Spezialdünger-Fähigkeit wird beim nächsten normalen Angriff garantiert eine Kollapskugel abgeschossen.
+
+[DMDRAGONFRUIT_PLANTFOOD_DESCRIPTION]
+Die Dunkle-Materie-Drachenfrucht beschwört einen Drachen, der jeweils eine riesige Dunkle-Materie-Kugel auf drei zufällig ausgewählte Zombie-Positionen auf dem Spielfeld spuckt. Dies fügt den Zombies im 5×5-Bereich um den Aufprallpunkt 1500 Schadenspunkte zu und versetzt sie in den Quantenzustand.
+
+[DMDRAGONFRUIT_AVATAR_PLANTFOOD_DESCRIPTION]
+Die Anzahl der Drachenatems-Angriffe wird auf 5 erhöht.
+
+[DMDRAGONFRUIT_TOOLTIP]
+Greift mit Materie-Feuerbällen an, verursacht Schaden vom Typ „Kosmos“ und versetzt die Ziele in den Quantenzustand.
+
+[NAGASALAK]
+Salak
+
+[NAGASALAK_DESCRIPTION]
+{KEYWORD}Reichweite: {STAT} gesamte Zeile
+{KEYWORD}Eigenschaft: {STAT} Durchdringender Wasserwirbel-Angriff, der einen Einfrier-Effekt verursacht
+{KEYWORD}Pflanzenmerkmal: {STAT} grüne Pflanze
+
+{FLAVOR}„Spüre die Kraft der Tiefsee! “ Die Salak schwingt ihren Schlangenschwanz, wirbelt einen Wasserwirbel auf und fegt alle Gegner vor sich hinweg.
+
+[NAGASALAK_DESCRIPTION_HEADER]
+Schwingt den Schlangenschwanz, wirbelt einen Wasserwirbel auf und bewegt sich vorwärts, wodurch Zombies vor ihr kontinuierlichen Schaden und einen Einfrier-Effekt erleiden
+
+[NAGASALAK_TOOLTIP]
+Wirbelt einen Wasserwirbel auf und dieser bewegt sich vorwärts, wodurch sie den Zombies vor sich anhaltenden Schaden zufügt und sie einfrieren kann
+
+[NAGASALAK_PRODUCT_SHORT_DESC]
+Sie schwingt ihren Schlangenschwanz, wirbelt einen Wasserwirbel auf und bewegt sich vorwärts, wodurch sie den Zombies vor ihr anhaltenden Schaden zufügt und sie einfriert
+
+[NAGASALAK_SKILL_LEVEL1]
+Salak-Wasserwirbel
+
+[NAGASALAK_SKILL_LEVEL1_DES]
+Der Wasserwirbel durchdringt alle Ziele. Die Bewegungsgeschwindigkeit beträgt 2 Felder pro Sekunde, solange er keinen Zombie berührt; bei Kontakt mit einem Zombie verringert sie sich auf 1 Feld pro Sekunde. Während des Kontakts mit einem Zombie verursacht er alle 0,5 Sekunden 140 Schadenspunkte und führt bei jedem Schadenstreffer zu einer Einfrierung von 0,5 Sekunden.
+
+[NAGASALAK_SKILL_LEVEL2]
+Salak-Wirbel
+
+[NAGASALAK_SKILL_LEVEL2_DES]
+Der Wasserwirbel durchdringt alle Ziele. Solange er keinen Zombie berührt, beträgt die Bewegungsgeschwindigkeit 2 Felder pro Sekunde; bei Kontakt mit einem Zombie verringert sie sich auf 1 Feld pro Sekunde. Während des Kontakts mit einem Zombie verursacht er alle 0,3 Sekunden 210 Schadenspunkte und führt bei jedem Schadenstreffer zu einer 0,5-sekündigen Einfrierung.
+
+[NAGASALAK_SKILL_LEVEL5]
+Zorn des Wassergottes
+
+[NAGASALAK_SKILL_LEVEL5_DES]
+Normale Angriffe haben eine Wahrscheinlichkeit von 60 %, zwei Wasserwirbel zu erzeugen. Diese durchdringen ebenfalls alle Ziele, verursachen mit extrem hoher Frequenz 420 Schaden und führen bei jedem Treffer zu einer 0,5-sekündigen Einfrierung.
+
+[NAGASALAK_AVATAR_NAME]
+Salak-Outfit
+
+[STORE_PRODUCT_AVATAR_NAGASALAK]
+Der Strudel enthält zufällig Meereslebewesen, die sich mitdrehen und den Schaden erhöhen
+
+[STORE_PRODUCT_AVATAR_NAGASALAK_TITLE]
+Kostüm
+
+[NAGASALAK_NEW_SKILL_LEVEL1_DES]
+Die Salak schwingt ihren Schlangenschwanz, um einen Wasserwirbel zu erzeugen, der einen Strudel vorwärtstreibt. Der Strudel durchdringt alle Ziele und verursacht bei Kontakt mit Zombies Schaden sowie einen Einfrier-Effekt.
+
+[NAGASALAK_NEW_SKILL_LEVEL2_DES]
+Solange der Wasserwirbel einen Zombie berührt, verursacht er alle 0,4 Sekunden 210 Schadenspunkte und führt bei jedem Schadenstreffer zu einer 0,5-sekündigen Einfrierung.
+
+[NAGASALAK_NEW_SKILL_LEVEL3_DES]
+Solange der Wasserwirbel mit einem Zombie in Kontakt steht, verursacht er alle 0,3 Sekunden 280 Schadenspunkte und führt bei jedem Treffer zu einer 0,5-sekündigen Einfrierung.
+
+[NAGASALAK_NEW_SKILL_LEVEL4_DES]
+Beim Pflanzen besteht eine mittlere Wahrscheinlichkeit, dass die Spezialdünger-Fähigkeit sofort ausgelöst wird.
+
+[NAGASALAK_NEW_SKILL_LEVEL5_DES]
+Bei normalen Angriffen besteht eine 60%-ige Wahrscheinlichkeit, zwei Wasserwirbel zu schleudern, die alle 0,15 Sekunden 420 Schadenspunkte verursachen und bei jedem Treffer eine 0,5-Sekunden-Einfrierung auslösen.
+
+[NAGASALAK_PLANTFOOD_DESCRIPTION]
+Um das Wesen herum entstehen Wasserströme, die sich zu einer Wasserkugel formen und auf den nächsten Zombie zufliegen. Diese zerbricht und bildet einen riesigen Strudel, der die Zombies ins Zentrum zieht; kleine und mittelgroße Zombies werden sofort getötet.
+
+[NAGASALAK_AVATAR_PLANTFOOD_DESCRIPTION]
+Der Strudel enthält zufällig Meereslebewesen, die sich mitdrehen und so den Schaden erhöhen
+
+[AREA_X]
+X Form
+
+[DMDRAGONFRUIT_PRODUCT_SHORT_DESC]
+Feuert eine Flammenkugel aus dunkler Materie ab, die getroffenen Zombies Schaden vom Typ „Kosmos“ zufügt und den „Quanten“-Status verursacht. Im „Quanten“-Status verlangsamt sich die Zaubergeschwindigkeit von Zauberer-Zombies um das Dreifache; normale Geschosse, die einen Zombie im „Quanten“-Status treffen, werden nicht zerstört, sondern verursachen Schaden und lösen den Treffer-Effekt des jeweiligen Geschosses aus
+
+[DMDRAGONFRUIT_SKILL_LEVEL1]
+Energiebeherrschung
+
+[DMDRAGONFRUIT_SKILL_LEVEL1_DES]
+Wenn eine Feuerkugel ein Ziel trifft, löst sie hinter dem Ziel eine Explosion mit einem Radius von einem Feld aus, die den Zombies im Wirkungsbereich kosmischen Schaden zufügt und den Quantenzustand auslöst.
+
+[DMDRAGONFRUIT_SKILL_LEVEL2]
+Energiebeherrschung
+
+[DMDRAGONFRUIT_SKILL_LEVEL2_DES]
+Der Explosionsradius der Feuerkugeln wird auf einen fächerförmigen Bereich erweitert; Zombies im Wirkungsbereich erleiden kosmischen Schaden und erhalten den Quantenzustand
+
+[DMDRAGONFRUIT_SKILL_LEVEL5]
+Vernichtender Drachenatem
+
+[DMDRAGONFRUIT_SKILL_LEVEL5_DES]
+Bei einem Angriff besteht eine Wahrscheinlichkeit von 30%, dass ein Kollapsgeschoss ausgestoßen wird. Trifft das Kollapsgeschoss den ersten Zombie, vernichtet es alle Nicht-Elite- und Nicht-Boss-Zombies in dessen Feld und verwandelt sich anschließend in eine normale Angriffskugel, die ihren Flug fortsetzt. Nach dem Einsatz der Spezialdünger-Fähigkeit wird beim nächsten normalen Angriff garantiert ein Kollapsgeschoss ausgestoßen.
+
+[DMDRAGONFRUIT_AVATAR_NAME]
+Dunkle-Materie-Drachenfrucht-Skin
+
+[STORE_PRODUCT_AVATAR_DMDRAGONFRUIT]
+Anzahl der Atemangriffe auf 5 erhöht
+
+[PLANT_TAG_39]
+Kosmo
+
 [EYWA]
 Nuwa Schlangenschwanzgras
 
@@ -76750,6 +76896,15 @@ Kupfermünze
 [MAT_MAUSOLEUM_HARD_COIN]
 Jadestein
 
+[MAT_SUPER_AVATAR_TICKET_A]
+Super-Outfit-Geschenkbox A (Mehrfachauswahl)
+
+[MAT_SUPER_AVATAR_TICKET_A_USE]
+Nach dem Öffnen kannst du ein Super-Outfit auswählen
+
+[MAT_SUPER_AVATAR_TICKET_A_GOT_WAY]
+Belohnung aus dem geheimen Reich
+
 [MAT_MAUSOLEUM_2_HARD_COIN]
 Seelenstein
 
@@ -85210,4 +85365,4 @@ Gegenstandsbetrug erkannt.
 [ZOMBOSS_QIGONG_CURE_WARNING]
 Die nächste Goldene Glocke hat noch {NUM} Sekunden zum Aufladen.
 
-[PVZ2_CHINESE_END]SE_END]SE_END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]_END]ESE_END]_END]D]ESE_END]_END]_END]ESE_END]_END]_END]_END]ESE_END]_END]ND]ESE_END]_END]END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]_END]ESE_END]_END]_END]_END]D]ND]D]D]ND]D]D]
+[PVZ2_CHINESE_END]SE_END]SE_END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]_END]ESE_END]_END]D]ESE_END]_END]_END]ESE_END]_END]_END]_END]ESE_END]_END]ND]ESE_END]_END]END]E_END]INESE_END]_END]ESE_END]_END]ESE_END]_END]_END]ESE_END]_END]_END]_END]D]ND]D]D]ND]D]D]ND]_END]_END]_END]D]ND]D]D]ND]D]D]
