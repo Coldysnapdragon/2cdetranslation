@@ -11,6 +11,187 @@ Lass das Rasenobjekt nicht zerstört werden!
 [STARCHALLENGE_PROTECTTHEGRIDITEM_NAME]
 Schütze das Rasenobjekt
 
+[UI_CARNIVAL_TAB1]
+Karnevals-Bonusse
+
+[UI_CARNIVAL_TITLE]
+Karnevalssaison für Neulinge
+
+[UI_CARNIVAL_TAB2]
+Geschenke für Online-Spieler
+
+[UI_CARNIVAL_TAB3]
+Zeitlich begrenzte Verlosung
+
+[UI_CARNIVAL_TAB4]
+Diamanten-Rückerstattung bei Aufladung
+
+[UI_CARNIVAL_TAB5]
+Zeitlich begrenzte Sonderangebote
+
+[UI_CARNIVAL_SIGN_TIPS]
+Bei dieser Aktion können maximal noch ^FFFF00 {NUM} ^oldclr Mal nachgemeldet werden
+
+[UI_CARNIVAL_ONLINE_TEXT]
+Während der Aktionsdauer online sein
+
+[UI_CARNIVAL_ONLINE_TASK]
+Insgesamt {NUM} Stunden online
+
+[UI_CARNIVAL_ONLINE_FIANL_TASK]
+12 Stunden während des Aktionszeitraums online
+
+[UI_CARNIVAL_ONLINE_MINUTES]
+{NUM} Minuten online
+
+[UI_CARNIVAL_ONLINE_HOURS]
+{NUM} Stunden online
+
+[UI_CARNIVAL_ONLINE_HOURS_MINUTES]
+{HOURS} Stunden und {MINUTES} Minuten online
+
+[UI_CARNIVAL_ONLINE_FINAL_REQUIREMENT]
+Aufgabenanforderung: {TIME} während des Eventzeitraums online sein
+
+[UI_CARNIVAL_ONLINE_REWARD_SELECT_TITLE]
+Endbelohnung für die Online-Zeit auswählen
+
+[UI_CARNIVAL_GACHA_TIPS]
+Noch {NUM} Versuche, um garantiert einen Hauptpreis zu erhalten
+
+[UI_CARNIVAL_GACHA]
+Zum Ziehen hier klicken
+
+[UI_CARNIVAL_GACHA_ENABLE_TIPS]
+{NUM} Ziehungen möglich
+
+[UI_CARNIVAL_GRAND_PRIZE_SELECT_TITLE]
+Großpreis-Artefakt auswählen
+
+[UI_CARNIVAL_GRAND_PRIZE_SELECT_REQUIRED]
+Bitte tippe zunächst auf die Geschenkbox für den frei wählbaren Großpreis in der Mitte, wähle den Großpreis aus und führe dann die Ziehung durch.
+
+[UI_CARNIVAL_GRAND_PRIZE_CONFIRM_TITLE]
+Hauptpreis bestätigen
+
+[UI_CARNIVAL_MAKEUP_CONFIRM]
+Nachziehen?
+
+[UI_CARNIVAL_PAID_MAKEUP_CONFIRM]
+Möchtest du {NUM} Diamanten ausgeben, um nachzuziehen?
+
+[UI_CARNIVAL_GRAND_PRIZE_CONFIRM_DESCRIPTION]
+Die Auswahl des Hauptpreises kann nicht mehr geändert werden. Möchten Sie dies bestätigen?
+
+[UI_CARNIVAL_TASK_ACHIEVED]
+Erreicht
+
+[UI_CARNIVAL_TASK_UNACHIEVED]
+Nicht erreicht
+
+[UI_CARNIVAL_TASK_PROGRESS]
+{NUM} / {TOTAL}
+
+[UI_CARNIVAL_REWARD_QUANTITY]
+x{NUM}
+
+[UI_CARNIVAL_RECHARGED]
+Aufgeladen:
+
+[UI_CARNIVAL_RECHARGE_REQUIREMENT]
+{NUM} Yuan
+
+[UI_CARNIVAL_GIFT_SUPER_AVATAR]
+Super-Outfit
+
+[UI_CARNIVAL_GIFT_ADVANCED]
+Erweitertes Karnevalspaket
+
+[UI_CARNIVAL_GIFT_SUPER]
+Super-Karnevals-Geschenkpaket
+
+[UI_CARNIVAL_GIFT_COSTUME]
+Karnevals-Outfit-Geschenkpaket
+
+[UI_CARNIVAL_GIFT_REMAINING]
+Noch {NUM} Mal erhältlich
+
+[UI_CARNIVAL_INFO_TITLE]
+Erläuterungen zur Aktion
+
+[UI_CARNIVAL_INFO_DEC]
+I. Veranstaltungszeitraum
+Die Veranstaltung dauert 7 Tage, wobei der Tag des Starts als Tag 1 zählt. Nach Ende der Veranstaltung gibt es eine zweitägige Frist zum Einlösen der Belohnungen.
+II. Karnevalsvorteile
+Während des Veranstaltungszeitraums können sich Spieler täglich anmelden und die entsprechenden Belohnungen erhalten. Bei dieser Veranstaltung können maximal 2 Anmeldungen nachträglich kostenlos nachgeholt werden; jede weitere nachträgliche Anmeldung kostet 50 Diamanten (nachträgliche Anmeldungen sind auch während der Frist zum Einlösen der Belohnungen möglich).
+III. Belohnungen für Online-Zeit
+1. Sobald die kumulierte Online-Zeit die entsprechenden Anforderungen erreicht hat, können die entsprechenden Belohnungen abgeholt werden.
+2. Als Abschlussbelohnung kann eine Gruppe aus folgenden Optionen ausgewählt werden: Eis-Wassermelonen-Werfer, Energie-Pomelo, Windschutzgras, Eis-Pilz, Engelssternfrucht, Angriffs-Bambussoldat, Feuerdrachengras, Eisdrachengras, Maiskanone, Auberginen-Ninja, Stachel-Okra und Gift-Erbsen-Schütze. Die Auswahl der Belohnung kann vor dem Einlösen geändert werden, nach dem Einlösen ist eine Änderung nicht mehr möglich.
+IV. Zeitlich begrenzte Verlosung
+1. Nach Abschluss der täglichen Aufgaben erhalten Spieler jeweils eine Teilnahmechance für die Verlosung.
+2. Spieler müssen zunächst auf der Aktionsseite einen Hauptpreis auswählen, bevor sie an der Verlosung teilnehmen können. Die Auswahl des Hauptpreises kann nach der Auswahl nicht mehr geändert werden. Zur Auswahl stehen folgende Artefakte: Arcade-Artefakt, Gachapon-Artefakt, Schild-Artefakt, Kamera-Artefakt, Rock-Artefakt, Evolutions-Artefakt, Degradations-Artefakt, Goldverwandlungs-Artefakt, Wasserpistolen-Artefakt und Skateboard-Artefakt.
+3. Der Hauptpreis kann im Rahmen dieser Aktion nur einmal gewonnen werden. Sollte bei den ersten 11 Ziehungen kein Hauptpreis gewonnen werden, wird der ausgewählte Hauptpreis bei der 12. Ziehung garantiert gewonnen. Nach dem Gewinn des Hauptpreises können Spieler die verbleibenden Ziehungen weiterhin nutzen, um andere Belohnungen zu erhalten. Der Hauptpreis wird nicht erneut vergeben; seine Gewinnwahrscheinlichkeit wird auf die anderen Preise verteilt.
+V. Diamanten-Rückerstattung bei Aufladung
+Wenn während des Aktionszeitraums die kumulierte Aufladesumme den entsprechenden Betrag erreicht, können Diamantenbelohnungen der entsprechenden Stufe abgeholt werden.
+VI. Zeitlich begrenzte Sonderangebote
+1. Während des Aktionszeitraums stehen die folgenden frei wählbaren Geschenkpakete zur Verfügung. Spieler können vor dem Kauf den Inhalt der Pakete einsehen und beim Kauf die gewünschten Belohnungen auswählen.
+2. Premium-Karnevalspaket: 10 violette Pflanzenfragmente nach Wahl, dauerhaft auf 3 Käufe begrenzt; bereits ausgewählte Pflanzen können nicht erneut ausgewählt werden.
+3. Super-Karnevalspaket: 10 orangefarbene Pflanzenfragmente nach Wahl, dauerhaft auf 3 Käufe begrenzt; bereits ausgewählte Pflanzen können nicht erneut ausgewählt werden.
+4. Karnevals-Outfit-Paket: Super-Outfit nach Wahl, dauerhaft auf 1 Kauf begrenzt. Zur Auswahl stehen die Super-Outfits „Vollzeitreisender“ für das Super-Maschinengewehr-Erbsen, „Schatten der Tiefsee“ für den Kaktus, „Science-Fiction-Mecha“ für die Energie-Mangostan, „Bullenkönig“ für den Kletten-Schlagmann sowie das Super-Outfit für die Fliesen-Rübe. Bereits besessene Super-Outfits können nicht ausgewählt werden.
+VII. Regeln für den Prämienzeitraum
+Nach Ende der Aktion beginnt ein zweitägiger Prämienzeitraum, in dem die einzelnen Module gemäß den folgenden Regeln behandelt werden:
+1. Karnevalsboni: Nachholungen sind möglich.
+2. Online-Prämien: Die Online-Zeit wird nicht weiter gezählt, bereits erreichte Belohnungen können weiterhin abgeholt werden.
+3. Zeitlich begrenzte Verlosung: Die täglichen Aufgaben werden nicht mehr fortgesetzt, verbleibende Verlosungsversuche können jedoch weiterhin genutzt werden.
+4. Diamanten-Rückerstattung bei Aufladung: Der Aufladebetrag wird nicht weiter angesammelt, bereits erreichte Belohnungsstufen können weiterhin eingelöst werden.
+5. Zeitlich begrenzte Sonderangebote: Die Seite wird geschlossen, der Kauf ist nicht mehr möglich.
+Nach Ablauf der Auszahlungsphase werden alle noch nicht eingelösten Belohnungen bei der nächsten Anmeldung nachträglich gutgeschrieben.
+
+[S34_MEMORY_LEVEL_NAME_009]
+Das darf man sich nicht entgehen lassen
+
+[S34_MEMORY_LEVEL_NAME_010]
+Einer der Besten
+
+[S34_MEMORY_LEVEL_NAME_011]
+Schneide ihn in der Mitte ab
+
+[S34_MEMORY_LEVEL_NAME_012]
+Glück beim Öffnen der Dose
+
+[S34_MEMORY_LEVEL_NAME_013]
+Dann frage ich dich
+
+[S34_MEMORY_LEVEL_NAME_014]
+Salutschüsse
+
+[S34_MEMORY_LEVEL_NAME_015]
+Auf dem Grab tanzen
+
+[S34_MEMORY_LEVEL_NAME_016]
+Ein kleiner Fisch wie ich
+
+[UNCHARTED_WORLD_RESET_HARD_MODE]
+Soll der aktuelle Fortschritt im Hard-Modus zurückgesetzt werden?
+
+[UNCHARTED_DANGERROOM_OPEN]
+Soll der Endlosmodus gestartet werden?
+
+[ZOMBIE_ZOMBOSS_QINSHIHUANG]
+Herrscher der unterirdischen Gräber
+
+[ZOMBIE_ZOMBOSS_QINSHIHUANG_DESCRIPTION]
+{FLAVOR}Das größte Hobby des Herrschers der unterirdischen Gräber ist es, in einem Haufen gesalzener Fische zu baden
+
+[ZOMBIE_ZOMBOSS_QINSHIHUANG_DESCRIPTION_HEADER]
+Wie mächtig sein Blick ist!
+
+[ZOMBIE_ZOMBOSS_QINSHIHUANG_BIG_SKILL_WARNING]
+Die ultimative Fähigkeit wird gleich ausgelöst. Besiegt den Herrscher des unterirdischen Palastes so schnell wie möglich und lasst ihn nicht sein Schwert ziehen!
+
+[ZOMBIE_ZOMBOSS_QINSHIHUANG_GHOST_BIG_SKILL_WARNING]
+Die Spezialattacke wird gleich ausgelöst. Besiegt den Herrscher des unterirdischen Palastes so schnell wie möglich und lasst ihn das Schwert des Königs von Qin nicht erfolgreich reparieren!
+
 [DARKMATTER_DRAGONFRUIT]
 Dunkle Materie-Drachenfrucht
 
